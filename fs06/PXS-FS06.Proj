@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project MCU="MC9989" ID="0x7361" MCU_Type="CRISC">
+  <ProWindows>
+    <Explorer fName="PXS-AS01">
+      <SouceCode fName="SourceCode">
+        <asmFile fName="adc.c" fPath="\adc.c" />
+        <asmFile fName="Display.c" fPath="\Display.c" />
+        <asmFile fName="i2c.c" fPath="\i2c.c" />
+        <asmFile fName="Interrupt.c" fPath="\Interrupt.c" />
+        <asmFile fName="led.c" fPath="\led.c" />
+        <asmFile fName="px1000drv.c" fPath="\px1000drv.c" />
+        <asmFile fName="timer.c" fPath="\timer.c" />
+        <asmFile fName="PXS-FS06.c" fPath="\PXS-FS06.c" />
+      </SouceCode>
+      <SouceCode fName="Output">
+        <asmFile fName="PXS-AS01.lst" fPath="\PXS-AS01.lst" />
+        <asmFile fName="PXS-AS01.s19" fPath="\PXS-AS01.s19" />
+      </SouceCode>
+      <SouceCode fName="Debug">
+        <asmFile fName="Define.h" fPath="\Define.h" />
+        <asmFile fName="Display.h" fPath="\Display.h" />
+        <asmFile fName="Global.h" fPath="\Global.h" />
+        <asmFile fName="i2c.h" fPath="\i2c.h" />
+        <asmFile fName="px1000drv.h" fPath="\px1000drv.h" />
+        <asmFile fName="timer.h" fPath="\timer.h" />
+      </SouceCode>
+    </Explorer>
+  </ProWindows>
+  <Option Value="0" Value0="50" Value1="15" Value2="0" Value3="0" Value4="0" Value5="0" Value6="0" Value7="0" Value8="0" Value9="0" Value10="0" Value11="0" Value12="0" Value13="0" />
+  <Compiler Name="gpasm.exe" />
+  <Language Name="C" />
+  <LoadFillMode Flag="false" FillValue="0" />
+  <ChipVCCValue Value="0x01" />
+  <WatchSymbol Name="gWorkmode" Addr="0044" Value="??" BitFlag="False" Bit="0" DataRes="1" Array="False" />
+  <WatchSymbol Name="sleepcount" Addr="002A" Value="??" BitFlag="False" Bit="0" DataRes="2" Array="False" />
+  <WatchSymbol Name="ledcount_100us" Addr="0038" Value="??" BitFlag="False" Bit="0" DataRes="2" Array="False" />
+  <WatchSymbol Name="lcd_on_2s_flag" Addr="??" Value="Error:not found" BitFlag="False" Bit="0" DataRes="0" Array="False" />
+  <WatchSymbol Name="heat_200us" Addr="0032" Value="??" BitFlag="False" Bit="0" DataRes="2" Array="False" />
+  <WatchSymbol Name="canReadPx1kFlag" Addr="0046" Value="??" BitFlag="False" Bit="0" DataRes="1" Array="False" />
+  <WatchSymbol Name="px1kdata1" Addr="004A" Value="??" BitFlag="False" Bit="0" DataRes="1" Array="False" />
+  <WatchSymbol Name="glastWorkmode" Addr="0045" Value="??" BitFlag="False" Bit="0" DataRes="1" Array="False" />
+  <WatchSymbol Name="modestart" Addr="0063" Value="??" BitFlag="False" Bit="0" DataRes="1" Array="False" />
+  <WatchSymbol Name="ADCR0" Addr="01B0" Value="??" BitFlag="False" Bit="0" DataRes="0" Array="False" />
+  <WatchSymbol Name="ADCR1" Addr="01B1" Value="??" BitFlag="False" Bit="0" DataRes="0" Array="False" />
+  <WatchSymbol Name="ADCR2" Addr="01B2" Value="??" BitFlag="False" Bit="0" DataRes="0" Array="False" />
+  <WatchSymbol Name="seg7_shock" Addr="??" Value="Error:not found" BitFlag="False" Bit="0" DataRes="0" Array="False" />
+</Project>
